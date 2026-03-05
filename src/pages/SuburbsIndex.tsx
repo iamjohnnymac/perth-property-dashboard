@@ -35,9 +35,9 @@ export function SuburbsIndex() {
   const [isDark, setIsDark] = useState(() => localStorage.getItem('theme') === 'dark');
 
   useEffect(() => {
-    document.title = 'Perth Suburbs - Property Data & Investment Stats | Perch';
+    document.title = 'Perth Suburbs - Property Data & Investment Stats | PerthPad';
     const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute('content', 'Browse property data for 27 Perth suburbs. Compare median prices, rental yields, and investment metrics. Updated daily by Perch.');
+    if (meta) meta.setAttribute('content', 'Browse property data for 27 Perth suburbs. Compare median prices, rental yields, and investment metrics. Updated daily by PerthPad.');
   }, []);
 
   useEffect(() => {
@@ -157,7 +157,7 @@ export function SuburbsIndex() {
           "@type": "ListItem",
           "position": i + 1,
           "name": s.suburb.charAt(0) + s.suburb.slice(1).toLowerCase(),
-          "url": "https://perth-property-dashboard.vercel.app/suburbs/" + slugify(s.suburb)
+          "url": "https://perthpad.app/suburbs/" + slugify(s.suburb)
         }))
       }) }} />
 

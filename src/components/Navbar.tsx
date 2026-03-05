@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, Bird, Building2, MapPin, TrendingUp, Moon, Sun, CalendarDays, BarChart2, Globe, Calculator } from 'lucide-react';
+import { Menu, Rocket, Building2, MapPin, TrendingUp, Moon, Sun, CalendarDays, BarChart2, Globe, Calculator } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -36,10 +36,10 @@ export function Navbar({ activeView, onViewChange, isDark, onToggleDark, activeP
       <nav className="max-w-7xl mx-auto h-14 px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <a href="/" className="flex items-center gap-2 whitespace-nowrap shrink-0">
-          <Bird className="h-6 w-6 text-primary" />
+          <Rocket className="h-6 w-6 text-primary" />
           <div>
-            <span className="font-bold text-xl">Perch</span>
-            <span className="hidden xl:inline text-xs text-muted-foreground ml-2">Your vantage point on Perth property</span>
+            <span className="font-bold text-xl">PerthPad</span>
+            <span className="hidden xl:inline text-xs text-muted-foreground ml-2">Your Perth property launchpad</span>
           </div>
         </a>
 
@@ -57,8 +57,8 @@ export function Navbar({ activeView, onViewChange, isDark, onToggleDark, activeP
             <SheetContent side="left">
               <SheetHeader>
                 <SheetTitle className="font-bold text-xl flex items-center gap-2">
-                  <Bird className="h-5 w-5 text-primary" />
-                  Perch
+                  <Rocket className="h-5 w-5 text-primary" />
+                  PerthPad
                 </SheetTitle>
               </SheetHeader>
               <nav className="flex flex-col gap-2 mt-6">

@@ -1,6 +1,6 @@
-# Perch
+# PerthPad
 
-Your vantage point on Perth property. Built with React, TypeScript, shadcn/ui, and Supabase.
+Your Perth property launchpad. Built with React, TypeScript, shadcn/ui, and Supabase.
 
 ## Features
 

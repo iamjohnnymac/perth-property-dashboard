@@ -1,4 +1,4 @@
-import { Bird, ExternalLink } from 'lucide-react';
+import { Rocket, ExternalLink } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -8,11 +8,11 @@ export function Footer() {
           {/* Logo & Description */}
           <div className="col-span-2 md:col-span-1">
             <a href="/" className="font-bold text-xl flex items-center gap-2 mb-4">
-              <Bird className="h-6 w-6 text-primary" />
-              <span>Perch</span>
+              <Rocket className="h-6 w-6 text-primary" />
+              <span>PerthPad</span>
             </a>
             <p className="text-sm text-muted-foreground">
-              Your vantage point on Perth property. Live data across 27 suburbs, updated daily.
+              Your Perth property launchpad. Live data across 27 suburbs, updated daily.
             </p>
           </div>
 
@@ -69,7 +69,7 @@ export function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>Perch — Data from Domain.com.au | Updated daily</p>
+          <p>PerthPad — Data from Domain.com.au | Updated daily</p>
         </div>
       </div>
     </footer>

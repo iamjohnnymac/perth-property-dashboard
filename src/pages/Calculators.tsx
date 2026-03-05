@@ -18,7 +18,7 @@ import {
 } from 'recharts';
 
 /* ============================================================
-   WA PROPERTY CALCULATORS - Perch
+   WA PROPERTY CALCULATORS - PerthPad
    All rates sourced from WA Government (RevenueWA) as at Feb 2026
    ============================================================ */
 
@@ -155,18 +155,18 @@ interface CalcDef {
 }
 
 const CALCS: CalcDef[] = [
-  { id: 'mortgage', slug: 'mortgage-repayments', title: 'Mortgage Repayments', desc: 'P&I vs Interest Only with amortisation chart', seoTitle: 'Perth Mortgage Repayment Calculator 2026 | Perch', seoDesc: 'Calculate P&I and interest-only mortgage repayments for Perth properties. Compare weekly, fortnightly and monthly payments with amortisation chart.', icon: Home, color: 'text-orange-500' },
-  { id: 'stamp', slug: 'stamp-duty-wa', title: 'Stamp Duty (WA)', desc: 'Transfer duty with first home buyer concessions', seoTitle: 'WA Stamp Duty Calculator 2026 | Perch', seoDesc: 'Calculate Western Australia transfer duty costs including first home buyer concessions and March 2025 threshold changes. Free and accurate.', icon: FileText, color: 'text-blue-500' },
-  { id: 'borrow', slug: 'borrowing-power', title: 'Borrowing Power', desc: 'How much can you borrow based on income', seoTitle: 'Perth Borrowing Power Calculator | Perch', seoDesc: 'Estimate how much you can borrow for a Perth property based on your income, expenses and current interest rates with 3% serviceability buffer.', icon: TrendingUp, color: 'text-green-500' },
-  { id: 'yield', slug: 'rental-yield', title: 'Rental Yield', desc: 'Gross and net yield with expense breakdown', seoTitle: 'Perth Rental Yield Calculator | Perch', seoDesc: 'Calculate gross and net rental yield for Perth investment properties with full expense breakdown including management fees, rates and insurance.', icon: Building2, color: 'text-purple-500' },
-  { id: 'buyrent', slug: 'buy-vs-rent', title: 'Buy vs Rent', desc: 'Break-even analysis with wealth comparison', seoTitle: 'Buy vs Rent Calculator Perth 2026 | Perch', seoDesc: 'Should you buy or rent in Perth? Compare long-term wealth with interactive chart and break-even analysis.', icon: Scale, color: 'text-teal-500' },
-  { id: 'offset', slug: 'offset-account', title: 'Offset Account', desc: 'Interest and time saved with your offset', seoTitle: 'Offset Account Savings Calculator | Perch', seoDesc: 'Calculate how much interest and time your offset account saves on your home loan. See equivalent rate comparison.', icon: PiggyBank, color: 'text-pink-500' },
-  { id: 'compare', slug: 'loan-comparison', title: 'Loan Comparison', desc: 'Compare two loan scenarios side by side', seoTitle: 'Home Loan Comparison Calculator | Perch', seoDesc: 'Compare two home loan scenarios side by side. Monthly payments, total interest and break-even time for refinancing.', icon: BarChart3, color: 'text-indigo-500' },
-  { id: 'equity', slug: 'equity-calculator', title: 'Equity Calculator', desc: 'Available equity for your next purchase', seoTitle: 'Home Equity Calculator Perth | Perch', seoDesc: 'Calculate your available and usable equity at 80% LVR. See your maximum purchase price for your next Perth property investment.', icon: Layers, color: 'text-amber-500' },
-  { id: 'nge', slug: 'negative-gearing', title: 'Negative Gearing', desc: 'Tax benefits of investment property losses', seoTitle: 'Negative Gearing Calculator Australia 2026 | Perch', seoDesc: 'Calculate tax benefits of negatively geared investment properties. Annual loss, marginal tax rate benefit and net cost after tax.', icon: Percent, color: 'text-red-500' },
-  { id: 'cgt', slug: 'capital-gains-tax', title: 'Capital Gains Tax', desc: 'CGT on investment property sale', seoTitle: 'Capital Gains Tax Calculator Australia 2026 | Perch', seoDesc: 'Calculate CGT on investment property sales including the 50% discount for properties held longer than 12 months.', icon: DollarSign, color: 'text-cyan-500' },
-  { id: 'fhog', slug: 'first-home-grants-wa', title: 'First Home Grants', desc: 'FHOG eligibility and stamp duty savings', seoTitle: 'WA First Home Owner Grant Calculator 2026 | Perch', seoDesc: 'Check eligibility for the $10K FHOG and stamp duty concessions in Western Australia including March 2025 threshold changes.', icon: Gift, color: 'text-lime-500' },
-  { id: 'land', slug: 'land-tax-wa', title: 'Land Tax (WA)', desc: 'Annual land tax for investment properties', seoTitle: 'WA Land Tax Calculator 2026 | Perch', seoDesc: 'Calculate annual land tax for Perth investment properties using current Western Australian progressive tax rates and thresholds.', icon: MapPin, color: 'text-rose-500' },
+  { id: 'mortgage', slug: 'mortgage-repayments', title: 'Mortgage Repayments', desc: 'P&I vs Interest Only with amortisation chart', seoTitle: 'Perth Mortgage Repayment Calculator 2026 | PerthPad', seoDesc: 'Calculate P&I and interest-only mortgage repayments for Perth properties. Compare weekly, fortnightly and monthly payments with amortisation chart.', icon: Home, color: 'text-orange-500' },
+  { id: 'stamp', slug: 'stamp-duty-wa', title: 'Stamp Duty (WA)', desc: 'Transfer duty with first home buyer concessions', seoTitle: 'WA Stamp Duty Calculator 2026 | PerthPad', seoDesc: 'Calculate Western Australia transfer duty costs including first home buyer concessions and March 2025 threshold changes. Free and accurate.', icon: FileText, color: 'text-blue-500' },
+  { id: 'borrow', slug: 'borrowing-power', title: 'Borrowing Power', desc: 'How much can you borrow based on income', seoTitle: 'Perth Borrowing Power Calculator | PerthPad', seoDesc: 'Estimate how much you can borrow for a Perth property based on your income, expenses and current interest rates with 3% serviceability buffer.', icon: TrendingUp, color: 'text-green-500' },
+  { id: 'yield', slug: 'rental-yield', title: 'Rental Yield', desc: 'Gross and net yield with expense breakdown', seoTitle: 'Perth Rental Yield Calculator | PerthPad', seoDesc: 'Calculate gross and net rental yield for Perth investment properties with full expense breakdown including management fees, rates and insurance.', icon: Building2, color: 'text-purple-500' },
+  { id: 'buyrent', slug: 'buy-vs-rent', title: 'Buy vs Rent', desc: 'Break-even analysis with wealth comparison', seoTitle: 'Buy vs Rent Calculator Perth 2026 | PerthPad', seoDesc: 'Should you buy or rent in Perth? Compare long-term wealth with interactive chart and break-even analysis.', icon: Scale, color: 'text-teal-500' },
+  { id: 'offset', slug: 'offset-account', title: 'Offset Account', desc: 'Interest and time saved with your offset', seoTitle: 'Offset Account Savings Calculator | PerthPad', seoDesc: 'Calculate how much interest and time your offset account saves on your home loan. See equivalent rate comparison.', icon: PiggyBank, color: 'text-pink-500' },
+  { id: 'compare', slug: 'loan-comparison', title: 'Loan Comparison', desc: 'Compare two loan scenarios side by side', seoTitle: 'Home Loan Comparison Calculator | PerthPad', seoDesc: 'Compare two home loan scenarios side by side. Monthly payments, total interest and break-even time for refinancing.', icon: BarChart3, color: 'text-indigo-500' },
+  { id: 'equity', slug: 'equity-calculator', title: 'Equity Calculator', desc: 'Available equity for your next purchase', seoTitle: 'Home Equity Calculator Perth | PerthPad', seoDesc: 'Calculate your available and usable equity at 80% LVR. See your maximum purchase price for your next Perth property investment.', icon: Layers, color: 'text-amber-500' },
+  { id: 'nge', slug: 'negative-gearing', title: 'Negative Gearing', desc: 'Tax benefits of investment property losses', seoTitle: 'Negative Gearing Calculator Australia 2026 | PerthPad', seoDesc: 'Calculate tax benefits of negatively geared investment properties. Annual loss, marginal tax rate benefit and net cost after tax.', icon: Percent, color: 'text-red-500' },
+  { id: 'cgt', slug: 'capital-gains-tax', title: 'Capital Gains Tax', desc: 'CGT on investment property sale', seoTitle: 'Capital Gains Tax Calculator Australia 2026 | PerthPad', seoDesc: 'Calculate CGT on investment property sales including the 50% discount for properties held longer than 12 months.', icon: DollarSign, color: 'text-cyan-500' },
+  { id: 'fhog', slug: 'first-home-grants-wa', title: 'First Home Grants', desc: 'FHOG eligibility and stamp duty savings', seoTitle: 'WA First Home Owner Grant Calculator 2026 | PerthPad', seoDesc: 'Check eligibility for the $10K FHOG and stamp duty concessions in Western Australia including March 2025 threshold changes.', icon: Gift, color: 'text-lime-500' },
+  { id: 'land', slug: 'land-tax-wa', title: 'Land Tax (WA)', desc: 'Annual land tax for investment properties', seoTitle: 'WA Land Tax Calculator 2026 | PerthPad', seoDesc: 'Calculate annual land tax for Perth investment properties using current Western Australian progressive tax rates and thresholds.', icon: MapPin, color: 'text-rose-500' },
 ];
 
 
@@ -1078,7 +1078,7 @@ export function Calculators() {
       // Canonical URL
       let canonical = document.querySelector('link[rel="canonical"]');
       if (!canonical) { canonical = document.createElement('link'); canonical.setAttribute('rel', 'canonical'); document.head.appendChild(canonical); }
-      canonical.setAttribute('href', `https://perth-property-dashboard.vercel.app/calculators/${activeDef.slug}`);
+      canonical.setAttribute('href', `https://perthpad.app/calculators/${activeDef.slug}`);
       // JSON-LD
       let jsonLd = document.getElementById('calc-jsonld');
       if (!jsonLd) { jsonLd = document.createElement('script'); jsonLd.id = 'calc-jsonld'; jsonLd.setAttribute('type', 'application/ld+json'); document.head.appendChild(jsonLd); }
@@ -1087,18 +1087,18 @@ export function Calculators() {
         '@type': 'WebApplication',
         'name': activeDef.seoTitle.split(' | ')[0],
         'description': activeDef.seoDesc,
-        'url': `https://perth-property-dashboard.vercel.app/calculators/${activeDef.slug}`,
+        'url': `https://perthpad.app/calculators/${activeDef.slug}`,
         'applicationCategory': 'FinanceApplication',
         'operatingSystem': 'Any',
         'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'AUD' },
-        'creator': { '@type': 'Organization', 'name': 'Perch' }
+        'creator': { '@type': 'Organization', 'name': 'PerthPad' }
       });
     } else {
-      document.title = 'Property Calculators Perth | Perch';
+      document.title = 'Property Calculators Perth | PerthPad';
       let metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute('content', '12 free property calculators for Perth buyers and investors. Mortgage repayments, stamp duty, borrowing power, rental yield, negative gearing and more.');
       let canonical = document.querySelector('link[rel="canonical"]');
-      if (canonical) canonical.setAttribute('href', 'https://perth-property-dashboard.vercel.app/calculators');
+      if (canonical) canonical.setAttribute('href', 'https://perthpad.app/calculators');
       const jsonLd = document.getElementById('calc-jsonld');
       if (jsonLd) jsonLd.remove();
     }
